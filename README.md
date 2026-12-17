@@ -177,6 +177,10 @@ npm test
 
 见 [docs/verification.md](docs/verification.md)：逻辑单测、目录安装与 GitHub 安装、实时槽位注册、浮层定位（真实宿主 CSS + 无头 Chrome，改前/改后对照）均已覆盖。
 
+## 相关插件（同作者）
+
+- [输入框天气（dsh-composer-weather）](https://github.com/moonmoonCL/dsh-composer-weather) — 在 DSH 输入框上方加一小片克制的细雪或细雨；纯氛围，不读草稿、不接管输入。与峰谷提示相互独立，可单独安装。
+
 ## License
 
 [MIT](LICENSE)

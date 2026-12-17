@@ -177,6 +177,10 @@ npm test
 
 See [docs/verification.md](docs/verification.md). Unit tests, directory and GitHub installation, the live slot registration, and the tooltip placement against the host composer CSS (headless Chrome, before/after) were verified.
 
+## Related plugin (same author)
+
+- [Composer weather (dsh-composer-weather)](https://github.com/moonmoonCL/dsh-composer-weather) — a quiet band of fine snow or fine rain above the DSH composer. Ambient only: it does not read drafts or capture input. Independent of this peak-hours badge; install it on its own if useful.
+
 ## License
 
 [MIT](LICENSE)
